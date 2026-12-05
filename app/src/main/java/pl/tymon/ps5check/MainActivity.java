@@ -48,7 +48,7 @@ public class MainActivity extends Activity {
             "hjp01.ps5.update.playstation.net";
 
     /** Host that should be reachable - proves the phone has internet at all. */
-    static final String CONTROL_HOST = "www.playstation.com";
+    static final String CONTROL_HOST = "www.google.com";
 
     static final int BLOCKED = 0, OPEN = 1, NOT_EXIST = 2;
 
